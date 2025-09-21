@@ -1,0 +1,15 @@
+{
+    "musicChannelId": "1171503891536420985",
+    "welcomeChannelId": "",
+    "genChannelId": "",
+    "embedChannelId": "",
+    "vendasChannelId": "",
+    "ticketChannelId": "",
+    "adminChannelId": "1171503888818512015",
+    "mPrefix": "!!musica",
+    "wPrefix": "!!bemvindo",
+    "gPrefix": "!!gerador",
+    "ePrefix": "!!embed",
+    "vPrefix": "!!vendas",
+    "tPrefix": "!!ticket"
+}

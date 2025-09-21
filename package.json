@@ -1,0 +1,43 @@
+{
+  "name": "lnx-store-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord para loja virtual LnX Store - sistema completo de vendas com carrinho, estoque e atendimento",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "loja-virtual",
+    "vendas",
+    "ecommerce",
+    "carrinho-de-compras",
+    "atendimento",
+    "tickets",
+    "lnx-store"
+  ],
+  "author": "LnX Team",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seu-usuario/lnx-store-bot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/seu-usuario/lnx-store-bot/issues"
+  },
+  "homepage": "https://github.com/seu-usuario/lnx-store-bot#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.11.0",
+    "dotenv": "^14.3.2",
+    "i": "^0.3.7"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.19"
+  }
+}
